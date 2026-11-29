@@ -14,6 +14,7 @@ _Avoid_: Inactive state, Disabled Mode, Off Mode, english mode
 
 **Toggle Hotkey**:
 The user-configurable key combination (default `Alt + \``) that switches between Pāli Mode and Bypass Mode.
+On macOS, Alt is Option and Win is Command; either name is accepted.
 _Avoid_: Hotkey, Shortcut, Toggle key, switcher
 
 **Status Indicator**:
