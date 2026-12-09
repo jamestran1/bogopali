@@ -18,7 +18,7 @@ On macOS, Alt is Option and Win is Command; either name is accepted.
 _Avoid_: Hotkey, Shortcut, Toggle key, switcher
 
 **Status Indicator**:
-The tray icon (Windows) or menu bar item (macOS) that shows which mode is active.
+The tray icon (Windows) or menu bar item (macOS) that shows which mode is active, or that Pāli Key lacks its Keyboard Permission.
 _Avoid_: Icon, tray menu
 
 ## Translation
@@ -52,3 +52,7 @@ _Avoid_: Injection, Backspace-and-Send action, conversion
 **Hook Conflict**:
 Contention that occurs when Pāli Key and another input utility (such as UniKey or EVKey) both capture global keyboard input at the same time.
 _Avoid_: Keyboard crash, hook clash
+
+**Keyboard Permission**:
+The permission the operating system must give Pāli Key before it can watch and replace keystrokes typed in other apps. Only macOS requires the user to grant it; while it is missing, no Replacement happens.
+_Avoid_: Accessibility permission, TCC grant, access rights
